@@ -37,3 +37,13 @@ $b = new BinarySearchTree(5);
 $b->insertMultiple(2, 7, 8, 3, 4);
 $b->delete($b->find(7)); //note that find is used as the node is needed to delete, incase or duplicate values
 ```
+
+The tree is also compatible with PHP's foreach loops, simply access it as you would normally
+```
+$b = new BinarySearchTree(10);
+$b->insertMultiple(1, 17, 2, 4);
+foreach($b as $node) {
+    echo $b;
+}
+```
+Which will print out all node values in order, in this case `1, 2, 4, 10, 17`
