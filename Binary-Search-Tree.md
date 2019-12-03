@@ -1,4 +1,4 @@
-PHP Trees has an implementation of a standard binary tree. through the `BinarySearchTree` include\
+PHP Trees has an implementation of a standard binary tree through the `BinarySearchTree` include\
 To create a binary tree simply do the following
 ```
 $b = new BinarySearchTree();
