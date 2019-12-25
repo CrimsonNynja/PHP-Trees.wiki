@@ -28,6 +28,20 @@ $r->index(5); //'5'
 $r->index(11); //'11'
 ```
 
+To insert new characters in the rope, at the given position
+
+```php
+$r = new PhpTrees\Rope("Hello World!");
+r->insert("More test", 4);
+```
+
+and to remove characters,
+
+```php
+$r = new PhpTrees\Rope("Hello World!");
+$r->removeSubstr(4, 2); //removes the characters from possition 4 through 6
+```
+
 There are several functions provided to the rope through the RopeFunctions File (included by composer by default) to assist with common rope actions listed below.
 
 2 Ropes can also be concatenated through the use of the concatRope function
