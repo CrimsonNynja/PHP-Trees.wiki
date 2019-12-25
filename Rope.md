@@ -38,3 +38,12 @@ $r2 = new PhpTrees\Rope(" World!");
 
 $r3 = concatRope($r, $r2); //rope now contains, 'Hello World!'
 ```
+
+and can be split via the following, note that the result will be an array of Ropes. If the split point is greater then the rope's length or at the end, the result will be an array of the original rope
+
+```php
+$r = new PhpTrees\Rope("Hello");
+$split = splitRope($r, 2);
+//$split[0] = 'He'
+//$split[1] = 'llo'
+```
