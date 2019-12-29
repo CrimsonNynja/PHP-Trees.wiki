@@ -65,9 +65,17 @@ $split = splitRope($r, 2);
 Ropes also implement the ArrayAccess interface, so all array operations should be valid
 
 ```php
-$r = PhpTrees\Rope("hello");
+$r = new PhpTrees\Rope("hello");
 $r[] = " World!";
 $r[0] = 'H';
 echo $r[0];
 is_set($r[50]);
+```
+
+You can also echo out the rooe as well
+
+```php
+$r = new PhpTrees\Rope("hello")
+echo $r;
+//outputs hello
 ```
