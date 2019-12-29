@@ -4,4 +4,4 @@ Find below links for the documentation on everything currently offered in PHP Tr
 
 [Binary Search Tree](https://github.com/CrimsonNynja/PHP-Trees/wiki/Binary-Search-Tree)
 
-[Rope](https://github.com/CrimsonNynja/PHP-Trees/wiki/Rope) (still in development)
+[Rope](https://github.com/CrimsonNynja/PHP-Trees/wiki/Rope)
