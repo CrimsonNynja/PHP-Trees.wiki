@@ -1,4 +1,4 @@
-This page details the current features of the rope (still in development)
+This page details the current features of the rope
 
 To create a rope, much like the binary tree, the following is needed
 
