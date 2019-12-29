@@ -24,8 +24,8 @@ in a similar fashion, the character at a specific index can also be found
 ```php
 $r = new PhpTrees\Rope("Hello World!");
 $r->index(0); //'H'
-$r->index(5); //'5' 
-$r->index(11); //'11'
+$r->index(5); //' ' 
+$r->index(11); //'!'
 ```
 
 To insert new characters in the rope, at the given position
