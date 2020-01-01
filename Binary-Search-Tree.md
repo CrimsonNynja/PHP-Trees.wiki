@@ -56,3 +56,18 @@ foreach($b as $node) {
 ```
 
 Which will print out all node values in order, in this case `1, 2, 4, 10, 17`
+
+You can also allow for custom comparators in BSTs. This can be done in 2 ways. The result of the following will sort the BST in terms of string length. This can also be used for things like comparing custom objects
+
+```php
+// in the constructor
+$b = new BinarySearchTree("12345", function($val, $val2) {
+    return strlen($val) >= strlen($val2);
+});
+
+//as a function
+$b = new BinarySearchTree();
+$b->setComparitor(function($val, $val2) {
+    return strlen($val) >= strlen($val2);
+});
+```
