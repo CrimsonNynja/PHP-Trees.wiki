@@ -42,7 +42,7 @@ Nodes can also be deleted as well
 ```php
 $b = new BinarySearchTree(5);
 $b->insertMultiple(2, 7, 8, 3, 4);
-$b->delete($b->find(7)); //note that find is used as the node is needed to delete, incase or duplicate values
+$b->delete($b->find(7)); //note that find is used as the node is needed to delete, incase of duplicate values
 ```
 
 The tree is also compatible with PHP's foreach loops, simply access it as you would normally
