@@ -2,13 +2,13 @@ The Binary Heap can be created as such
 
 ```php
 use PhpTrees\BinaryHeap;
-$h = new BinaryHeap();  //with an option initial value here as well
+$h = new BinaryHeap();  //with an optional initial value here as well
 ```
 
 It can also be constructed from an existing array
 
 ```php
-$a = [1, 6, 5,2, 8, 6, 3, 2];
+$a = [1, 6, 5, 2, 8, 6, 3, 2];
 $h = new BinaryHeap();
 $h->constructFromArray($a);
 ```
