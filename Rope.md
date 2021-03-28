@@ -72,7 +72,7 @@ echo $r[0];
 is_set($r[50]);
 ```
 
-You can also echo out the rooe as well
+You can also echo out the rope as well
 
 ```php
 $r = new PhpTrees\Rope("hello")
